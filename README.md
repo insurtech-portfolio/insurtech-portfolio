@@ -30,8 +30,8 @@ Este portfolio reúne una colección de proyectos independientes y de alcance re
 ## Tecnologías
 
 ### Backend
-- Python
-- Django REST Framework
+- Java 
+- Spring Boot 
 
 ### Frontend
 - Next.js
